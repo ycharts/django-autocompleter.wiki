@@ -1,0 +1,1 @@
+https://github.com/ycharts/django-autocompleter/blob/master/DEVELOPMENT.md
